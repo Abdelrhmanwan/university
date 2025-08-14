@@ -1,0 +1,446 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Winky Rough", sans-serif;
+    scroll-behavior: smooth;
+}
+/************** section1 ******************/
+.header{
+   width: 100%;
+   min-height: 100vh;
+   background-image:linear-gradient(rgba(4,9,30,0.3),rgba(4,9,30,0.2)),url(images/uni-hall.jpeg);
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+nav{
+  display: flex;  
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px 20px;
+  position: relative;
+  width: 100%;
+  z-index: 1000;
+}
+nav  img{
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  transition: 0.9s;
+}
+nav img:hover{
+  transform: rotate(360deg);
+}
+.nav-link{
+  text-align:right;
+  flex:1;
+}
+.nav-link ul li{
+  list-style: none;
+  display: inline-block;
+  margin:0 20px;
+}
+.nav-link ul li a{
+   text-decoration: none;
+   color: white;
+   font-size: 20px;
+}
+.nav-link ul li::after{
+  content: "";
+  width:0%;
+  height: 2px;
+  margin: auto;
+  background-color: rgb(13, 170, 179);
+  display: block;
+  transition: 0.5s;
+}
+.nav-link ul li:hover::after{
+  width: 100%;
+}
+.text{
+  position: absolute;
+  width: 90%;
+  text-align: center;
+  color: white;
+  transform: translate(-50%,-50%);
+  top: 50%;
+  left: 50%; 
+}
+.text h1{
+  font-size: 60px; 
+}
+.text p{  
+  font-size: 20px;
+  margin: 40px 0;
+}
+.text a{
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 10px;
+  padding: 10px 16px;
+  border-bottom: 2px solid wheat;
+  transition: 0.7s; 
+}
+.text a:hover{
+  background-color:  rgb(13, 170, 179);
+  border:  rgb(13, 170, 179); 
+}
+.nav-link .fa-solid{
+  display: none;
+}
+nav .fa-solid{
+  display: none;
+}
+@media(max-width:700px){
+   .nav-link{
+  display: block;
+  position: absolute; 
+  text-align: left; 
+  height: 100vh;
+  width: 200px; 
+  top:0;
+  z-index:2px;
+  right: -200px;
+  background-color:  rgb(13, 170, 179);
+  transition:0.5s;
+    }
+   .text h1{
+    font-size: 40px;
+   }
+   .nav-link ul li {
+    display: block;
+    top:10px;
+    left:10;
+   }
+   .nav-link .fa-solid{
+    display: block;
+    font-size: 30px;
+    color: white;
+   }
+   nav .fa-solid{
+    display: block;
+    font-size: 30px;
+    color: white;
+   }
+}
+/******************* section2 ***********************/
+.Courses{
+  display: flex;
+  justify-content:center;
+  align-items: center;
+  flex-direction: column;
+  margin:60px 0;
+  text-align: center;
+}
+.Courses h1{
+  font-size:40px;
+}
+.Courses p{
+  font-size: 20px;
+  color:#777;
+  margin-top: 15px;
+}
+.row{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  margin-bottom: 50px;
+  margin-top: 50px;
+  width: 80%; 
+}
+.cloumn{
+  flex-basis: 31%;
+  background-color: rgb(174, 238, 252);
+  border-radius: 20px;
+  padding: 30px 15px;
+  transition: 0.6s;
+}
+.cloumn:hover{
+  box-shadow: 0 0 20px 0px rgb(3, 60, 62);
+}
+
+@media (max-width:700px) {
+  .row{
+    flex-direction: column;
+    gap: 15px;
+  }
+
+}
+@media (max-width:700px) {
+  .row1{
+    flex-direction: column;
+    gap: 15px;
+  }
+}
+/****************** section3 *********************/
+
+.campus{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+}
+.campus h1{
+  font-size: 40px;
+}
+.campus p{
+  font-size: 20px;
+  color:#777;
+  margin-top: 15px;
+}
+.cloumn2 {
+  flex-basis: 31%;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  bottom: 30px;
+}
+img{
+  width: 100%;
+}
+.cloumn2 .layer{
+  width: 100%;
+  height: 100%;
+  background-color: transparent;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: 0.6s;
+}
+.layer h3{
+position: absolute;
+bottom: 0;
+left: 28%;
+font-size: 35px;
+color: white;
+opacity: 0;
+transition: 0.6s;
+}
+.layer:hover{
+   background: rgba(7, 86, 100, 0.388);
+   
+}
+
+.layer:hover h3{
+opacity: 1;
+bottom: 49%;
+}
+.row1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  margin-bottom: 50px;
+  margin-top: 100px;
+  width: 80%;
+}
+.row2{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  width: 80%;
+  margin-bottom: 50px; 
+}
+@media (max-width:700px) {
+  .row2{
+    flex-direction: column;
+  }
+}
+/****************** section4 **********************/
+.row3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  
+  margin-top: 100px;
+  width: 80%;
+}
+.features{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 50px;
+}
+.features h1{
+  font-size: 40px;
+}
+.features p{
+  font-size: 20px;
+  color:#777;
+  margin-top: 10px;
+}
+.featurediv{
+  flex-basis: 32%;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 50px;
+  text-align: center;
+}
+.featurediv img{
+   width: 100%;
+   min-height: 50vh;
+   margin-bottom: 10px;
+   border-radius: 20px;
+}
+@media (max-width:700px) {
+  .row3{
+    flex-direction: column;
+  }
+}
+/************* section5 *********************/
+.row4{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  margin-bottom: 50px;
+  margin-top: 100px;
+  width: 80%;
+}
+.student{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  text-align: center;
+  margin-top: 50px;
+}
+.student h1{
+  font-size: 40px;
+}
+.student p{
+  font-size: 20px;
+  color:#777;
+  margin-top: 10px;
+}
+.review{
+  flex-basis: 44%;
+  display: flex;
+  padding: 25px;
+  position: relative;
+  border-radius: 20px;
+  text-align: left;
+  width: 90%;
+  background-color: rgb(42, 227, 181);
+  transition: 0.6s;
+  margin: 15px;
+}
+.review img{
+  height: 40px;
+  width: 30px;
+  border-radius: 50%;
+  margin:0 30px 0  10px;
+}
+.review .fa{
+  color: rgb(241, 0, 0);
+}
+@media (max-width:700px) {
+  .row4{
+    flex-direction: column;
+  }
+}
+/***************** section6 *****************************/
+.enroll{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  width: 80%;
+  margin: 100px auto;
+  padding: 170px 0;
+  flex-direction: column;
+  background-image: url(images/enroll.jpg);
+  background-position:center;
+  background-size:cover ;
+  background-image:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(images/enroll.jpg);
+}
+.enroll h1{
+  font-size: 60px;
+  color: white;
+  margin: 20px;
+}
+.enroll a{
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  border-radius: 10px;
+  padding: 10px 16px;
+  border-bottom: 2px solid wheat;
+  transition: 0.7s; 
+}
+.enroll a:hover{
+  background-color:  rgb(13, 170, 179);
+  border:  rgb(13, 170, 179); 
+}
+@media (max-width:700px) {
+  .enroll h1{
+    font-size: 30px;
+    font-weight: 200;
+  }
+}
+/***************** section7 *****************************/
+
+.gh {
+  display: flex;
+  flex-direction: column; 
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: rgb(142, 227, 231);
+  width: 100%;
+  height: auto; 
+  padding: 15px 0;
+  border-left: red 10px solid;
+  border-right: red 10px solid;
+  border-radius: 20px;
+}
+
+.social {
+  display: flex;
+  gap: 15px; 
+  margin-bottom: 8px; 
+}
+
+.social .fa {
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.social .fa:hover {
+  transform: scale(1.2);
+}
+.social .fa-facebook:hover{
+  color: #074de4;
+}
+.social .fa-instagram:hover{
+  color: #e4078f;
+}
+.social .fa-linkedin:hover{
+  color: #074de4;
+}
+.social .fa-youtube:hover{
+  color: red;
+}
+.social .fa-twitter:hover{
+  color: #074de4;
+}
+.gh p {
+  color:red;
+  margin: 0;
+}
